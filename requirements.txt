@@ -1,0 +1,10 @@
+yfinance
+pandas
+scikit-learn
+requests
+numpy
+python-dotenv
+streamlit
+
+# AI parsing runs locally through Ollama (https://ollama.com), no Python SDK needed:
+#   ollama pull qwen2.5:7b
